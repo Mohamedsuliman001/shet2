@@ -1,0 +1,8 @@
+{
+  "name": "اختبار إعداد وتصميم خطة البحث",
+  "description": "موقع تعليمي تفاعلي لاختبار الطلاب في محاضرة إعداد وتصميم خطة البحث",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
